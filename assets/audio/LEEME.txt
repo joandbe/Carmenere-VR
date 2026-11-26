@@ -1,0 +1,4 @@
+Coloca aquí tus archivos de audio (.mp3), con nombres sin espacios ni tildes.
+Luego escribe sus rutas en el objeto AUDIO_FILES al inicio del segundo <script> de index.html.
+Ejemplo:  musica: 'assets/audio/musica_base.mp3',
+Más detalles en README.md.
