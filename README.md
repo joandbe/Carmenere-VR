@@ -12,6 +12,12 @@ Proyecto final de la Unidad 3 (Interfaces Gráficas) del Taller de Diseño de In
 | Módulo de la unidad | Módulo 03: Realidad Virtual y Entornos Inmersivos 360° |
 | Autor | `<Nombre Apellido>` · `<Carrera, Universidad>` |
 
+## Demo
+
+[![El Redescubrimiento del Carménère: portada y recorrido por la cava](demo/demo.gif)](demo/demo.mp4)
+
+[Ver el video completo (MP4)](demo/demo.mp4)
+
 ---
 
 ## Índice
